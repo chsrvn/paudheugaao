@@ -104,8 +104,8 @@ export default function AboutPage() {
               colors. Perfect for plant growth, root aeration, and long-term use.
             </p>
             <ul className="space-y-2 text-gray-700 dark:text-gray-300">
-              <li>• Standard (12", 18", 24")</li>
-              <li>• Large (30", 36", 48")</li>
+              <li>• Standard (4x4, 6x6, 8x8, 10x10, 12x12)</li>
+              <li>• Large (15x15, 16x16, 18x18, 24x24)</li>
               <li>• Multiple color options</li>
               <li>• Excellent drainage</li>
             </ul>
@@ -116,13 +116,13 @@ export default function AboutPage() {
               HDPE Grow Bags
             </h3>
             <p className="text-gray-700 dark:text-gray-300 mb-4">
-              Durable HDPE bags with varying thickness options (50µ, 75µ, 100µ)
+              Durable HDPE bags with varying thickness options (170GSM, 230GSM, 270GSM)
               for different plant sizes and growing requirements.
             </p>
             <ul className="space-y-2 text-gray-700 dark:text-gray-300">
-              <li>• Thin (50µ) - Seedlings</li>
-              <li>• Standard (75µ) - General use</li>
-              <li>• Heavy-duty (100µ) - Commercial</li>
+              <li>• Thin (170GSM) - Seedlings</li>
+              <li>• Standard (230GSM) - General use</li>
+              <li>• Heavy-duty (270GSM) - Commercial</li>
               <li>• UV resistant</li>
             </ul>
           </div>
