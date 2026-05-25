@@ -1,7 +1,7 @@
 export type ProductType = 'geofabric' | 'hdpe';
 
 export interface ProductSize {
-  value: number;
+  value: string;
   unit: string; // 'cm', 'inch', 'liter'
 }
 
@@ -35,41 +35,32 @@ export const products: Product[] = [
   // Geofabric Products
   {
     id: 'geo-1',
-    name: 'Standard Geofabric Grow Bag',
+    name: 'Geofabric Grow Bag',
     type: 'geofabric',
     description:
       'Premium 400 GSM geofabric grow bags designed for optimal plant growth and root development.',
     gsm: 400,
     sizes: [
-      { value: 12, unit: 'inch' },
-      { value: 18, unit: 'inch' },
-      { value: 24, unit: 'inch' },
+      { value: '4x4', unit: 'inch' },
+      { value: '6x6', unit: 'inch' },
+      { value: '8x8', unit: 'inch' },
+      { value: '10x10', unit: 'inch' },
+      { value: '12x12', unit: 'inch' },
+      { value: '15x15', unit: 'inch' },
+      { value: '16x16', unit: 'inch' },
+      { value: '18x18', unit: 'inch' },
+      { value: '24x24', unit: 'inch' },
+      { value: '12x', unit: 'inch' },
+      { value: '15x6', unit: 'inch' },
+      { value: '24x6', unit: 'inch' },
     ],
-    colors: ['Black', 'Brown', 'Grey'],
-    imageUrl: 'https://via.placeholder.com/400x300?text=Geofabric+Grow+Bag',
+    colors: ['Maroon', 'Green', 'Camel', 'Light Gray', 'Dark Gray'],
+    imageUrl: '/images/products/grow-bag.jpg',
     benefits: [
       'Excellent water drainage',
       'Promotes healthy root development',
       'Durable and long-lasting',
       'Environmentally friendly material',
-    ],
-  },
-  {
-    id: 'geo-2',
-    name: 'Large Geofabric Grow Bag',
-    type: 'geofabric',
-    description:
-      'Extra large 400 GSM geofabric grow bags for big plants and trees.',
-    gsm: 400,
-    sizes: [
-      { value: 30, unit: 'inch' },
-      { value: 36, unit: 'inch' },
-      { value: 48, unit: 'inch' },
-    ],
-    colors: ['Black', 'Brown'],
-    imageUrl:
-      'https://via.placeholder.com/400x300?text=Large+Geofabric+Bag',
-    benefits: [
       'Superior strength for large plants',
       'Enhanced air circulation',
       'Professional grade material',
@@ -83,60 +74,28 @@ export const products: Product[] = [
     name: 'Thin HDPE Grow Bag',
     type: 'hdpe',
     description:
-      'Lightweight HDPE grow bags with 50 micron thickness for seedlings and small plants.',
-    thicknesses: [50],
+      'HDPE grow bags with a thickness of 170-270 microns for cost-effective plant growing solutions.',
+    thicknesses: [170,230,270],
     sizes: [
-      { value: 5, unit: 'liter' },
-      { value: 10, unit: 'liter' },
-      { value: 20, unit: 'liter' },
+      { value: '4x4', unit: 'inch' },
+      { value: '6x6', unit: 'inch' },
+      { value: '8x8', unit: 'inch' },
+      { value: '10x10', unit: 'inch' },
+      { value: '12x12', unit: 'inch' },
+      { value: '15x15', unit: 'inch' },
+      { value: '16x16', unit: 'inch' },
+      { value: '18x18', unit: 'inch' },
+      { value: '24x24', unit: 'inch' },
+      { value: '12x', unit: 'inch' },
+      { value: '15x6', unit: 'inch' },
+      { value: '24x6', unit: 'inch' },
     ],
-    imageUrl: 'https://via.placeholder.com/400x300?text=Thin+HDPE+Bag',
+    imageUrl: '/images/products/growbag.jpg',
     benefits: [
       'Cost-effective solution',
       'Ideal for seedlings',
       'Lightweight and easy to handle',
       'Perfect for nurseries',
-    ],
-  },
-  {
-    id: 'hdpe-2',
-    name: 'Standard HDPE Grow Bag',
-    type: 'hdpe',
-    description:
-      'Durable HDPE grow bags with 75 micron thickness for general plant cultivation.',
-    thicknesses: [75],
-    sizes: [
-      { value: 20, unit: 'liter' },
-      { value: 35, unit: 'liter' },
-      { value: 50, unit: 'liter' },
-    ],
-    imageUrl: 'https://via.placeholder.com/400x300?text=Standard+HDPE+Bag',
-    benefits: [
-      'Optimal strength-to-weight ratio',
-      'Suitable for medium plants',
-      'UV resistant',
-      'Excellent durability',
-    ],
-  },
-  {
-    id: 'hdpe-3',
-    name: 'Heavy-Duty HDPE Grow Bag',
-    type: 'hdpe',
-    description:
-      'Premium HDPE grow bags with 100 micron thickness for large plants and long-term use.',
-    thicknesses: [100],
-    sizes: [
-      { value: 50, unit: 'liter' },
-      { value: 75, unit: 'liter' },
-      { value: 100, unit: 'liter' },
-    ],
-    imageUrl:
-      'https://via.placeholder.com/400x300?text=Heavy-Duty+HDPE+Bag',
-    benefits: [
-      'Maximum durability',
-      'Perfect for commercial use',
-      'Long lifespan',
-      'Resistant to tears and punctures',
     ],
   },
 ];

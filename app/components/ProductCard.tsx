@@ -40,7 +40,7 @@ export function ProductCard({ product, onViewDetails }: ProductCardProps) {
         </div>
 
         {/* Specs */}
-        <div className="text-xs text-gray-600 dark:text-gray-400 space-y-1">
+        <div className="text-xs text-gray-600 dark:text-gray-400 space-y-2">
           {product.type === 'geofabric' ? (
             <>
               <p>
@@ -50,10 +50,19 @@ export function ProductCard({ product, onViewDetails }: ProductCardProps) {
                 <span className="font-medium">Colors:</span>{' '}
                 {product.colors.join(', ')}
               </p>
-              <p>
-                <span className="font-medium">Sizes:</span>{' '}
-                {product.sizes.map((s) => `${s.value}${s.unit}`).join(', ')}
-              </p>
+              <div>
+                <div className="flex flex-wrap gap-2 mt-1">
+                  {product.sizes.map((s, i) => (
+                    <span
+                      key={i}
+                      className="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-200 border border-emerald-100"
+                    >
+                      {s.value}
+                    </span>
+                  ))}
+                </div>
+                <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">Sizes in inches</p>
+              </div>
             </>
           ) : (
             <>
@@ -61,10 +70,19 @@ export function ProductCard({ product, onViewDetails }: ProductCardProps) {
                 <span className="font-medium">Thickness:</span>{' '}
                 {product.thicknesses.join(', ')}µ
               </p>
-              <p>
-                <span className="font-medium">Sizes:</span>{' '}
-                {product.sizes.map((s) => `${s.value}${s.unit}`).join(', ')}
-              </p>
+              <div>
+                <div className="flex flex-wrap gap-2 mt-1">
+                  {product.sizes.map((s, i) => (
+                    <span
+                      key={i}
+                      className="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-200 border border-emerald-100"
+                    >
+                      {s.value}
+                    </span>
+                  ))}
+                </div>
+                <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">Sizes in inches</p>
+              </div>
             </>
           )}
         </div>
